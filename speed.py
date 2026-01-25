@@ -12,7 +12,7 @@ def writing_speed(user_input: str, level_text: str, duration: int):
 
     # Accuracy
     correct = sum(1 for uw, rw in zip(user_words, ref_words) if uw == rw)
-    accuracy = (correct / len(user_words) * 100) if user_words else 0
+    accuracy = (correct / len(ref_words) * 100) if ref_words else 0
 
     return {
         "WPM": round(WPM, 2),
