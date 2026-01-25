@@ -43,7 +43,7 @@ class InterFace:
         #creating canvas
         self.canvas = Canvas(width= 500, height= 300, bg= BLUE, highlightthickness= 0)
         self.label = self.canvas.create_text(
-            250,150,text= "SPEET WRITING TEST", fill= DBLUE, font=(FONT_NAME,35, "bold"))
+            250,150,text= "SPEED WRITING TEST", fill= DBLUE, font=(FONT_NAME,35, "bold"))
         self.canvas.grid(column=1, row=1)
 
         #Timer Label
